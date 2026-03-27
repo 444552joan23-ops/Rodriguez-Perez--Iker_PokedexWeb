@@ -1,0 +1,84 @@
+body {
+font-family: 'Roboto', sans-serif;
+margin: 0;
+text-align: center;
+background-image: url('../img/fondo.jpg');
+background-size: cover;
+background-position: center;
+}
+
+h1 {
+background-color: rgba(255,0,0,0.8);
+color: white;
+padding: 20px;
+}
+
+.pokedex {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 30px;
+padding: 20px;
+}
+
+.pokedex img {
+width: 150px;
+transition: transform 0.3s;
+border-radius: 10px;
+}
+
+.pokedex img:hover {
+transform: scale(1.2);
+}
+
+/* Evoluciones */
+.evoluciones {
+display: flex;
+justify-content: center;
+gap: 20px;
+margin-top: 20px;
+}
+
+.evolucion {
+background-color: rgba(255,0,0,0.8);
+color: white;
+padding: 10px;
+border-radius: 10px;
+}
+
+.evolucion img {
+width: 100px;
+display: block;
+margin: auto;
+}
+
+@media (max-width: 600px) {
+.pokedex img {
+width: 100px;
+}
+.evoluciones {
+flex-direction: column;
+align-items: center;
+}
+}
+.card {
+background-color: rgba(255,255,255,0.9);
+border-radius: 15px;
+padding: 15px;
+width: 180px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+transition: transform 0.3s;
+}
+
+.card:hover {
+transform: scale(1.05);
+}
+
+.card img {
+width: 100px;
+}
+
+.stats {
+font-size: 14px;
+text-align: left;
+}
